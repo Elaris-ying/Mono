@@ -1,269 +1,591 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Return to Work Study</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="interact.js"></script>
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Return to Work Study</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="interact.js"></script>
+    </head>
+    <body>
+        <main class="container">
+            <div class="progress">
+                Step <span id="current-step">1</span> of 9
+            </div>
 
-  <main class="container">
-    <div class="progress">Step <span id="current-step">1</span> of 9</div>
+            <!-- Step 1: Consent -->
+            <section class="step active" id="step1">
+                <h2>Consent</h2>
+                <div class="step-content-center">
+                    <p>
+                        This study explores the barriers postpartum women face
+                        when returning to work. Your responses are anonymous and
+                        will only be used for research purposes.
+                    </p>
+                    <label class="option">
+                        <input type="checkbox" id="consent-checkbox" />
+                        I agree to participate in this study.
+                    </label>
 
-    <!-- Step 1: Consent -->
-    <section class="step active" id="step1">
-      <h2>Consent</h2>
-      <div class="step-content-center">
-      <p>
-        This study explores the barriers postpartum women face when returning to work.
-        Your responses are anonymous and will only be used for research purposes.
-      </p>
-      <label class="option">
-        <input type="checkbox" id="consent-checkbox">
-        I agree to participate in this study.
-      </label>
+                    <div class="buttons single">
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="validateStep1()"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-      <div class="buttons single">
-        <button type="button" class="next-btn" onclick="validateStep1()">Next</button>
-      </div> 
-      </div>
-    </section>
+            <!-- Step 2: Choose barriers -->
+            <section class="step" id="step2">
+                <h2>Which factors make returning to work difficult for you?</h2>
+                <div class="step-content-center">
+                    <p>Select up to 3 barriers.</p>
 
-    <!-- Step 2: Choose barriers -->
-    <section class="step" id="step2">
-      <h2>Which factors make returning to work difficult for you?</h2>
-      <div class="step-content-center">
-        <p>Select up to 3 barriers.</p>
+                    <div class="options-group">
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Childcare responsibilities"
+                            />
+                            Childcare responsibilities</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Lack of flexible working arrangements"
+                            />
+                            Lack of flexible working arrangements</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Loss of confidence or career identity"
+                            />
+                            Loss of confidence or career identity</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Skills gap / outdated skills"
+                            />
+                            Skills gap / outdated skills</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Limited time and energy"
+                            />
+                            Limited time and energy</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Financial pressure"
+                            />
+                            Financial pressure</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Lack of support from workplace / family / system"
+                            />
+                            Lack of support from workplace / family /
+                            system</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Social isolation or lack of professional networking"
+                            />
+                            Social isolation or lack of professional
+                            networking</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="checkbox"
+                                name="barrier"
+                                value="Perceived ageism or bias against career gaps"
+                            />
+                            Perceived ageism or bias against career gaps</label
+                        >
+                    </div>
 
-        <div class="options-group">
-        <label class="option"><input type="checkbox" name="barrier" value="Childcare responsibilities"> Childcare responsibilities</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Lack of flexible working arrangements"> Lack of flexible working arrangements</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Loss of confidence or career identity"> Loss of confidence or career identity</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Skills gap / outdated skills"> Skills gap / outdated skills</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Limited time and energy"> Limited time and energy</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Financial pressure"> Financial pressure</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Lack of support from workplace / family / system"> Lack of support from workplace / family / system</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Social isolation or lack of professional networking"> Social isolation or lack of professional networking</label>
-        <label class="option"><input type="checkbox" name="barrier" value="Perceived ageism or bias against career gaps"> Perceived ageism or bias against career gaps</label>
-        </div>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(2)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="goNext(2)"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-        <div class="buttons">
-            <button type="button" class="back-btn" onclick="goBack(2)">←Back</button>
-            <button type="button" class="next-btn" onclick="goNext(2)">Next</button>
-        </div>
-        </div>
-    </section>
+            <!-- Step 3: Rank barriers -->
+            <section class="step" id="step3">
+                <h2>Rank your selected barriers</h2>
+                <div class="step-content-center">
+                    <p>Choose the most important, second, and third barrier.</p>
 
-    <!-- Step 3: Rank barriers -->
-    <section class="step" id="step3">
-      <h2>Rank your selected barriers</h2>
-      <div class="step-content-center">
-      <p>Choose the most important, second, and third barrier.</p>
+                    <label for="rank1">Most impactful</label>
+                    <select id="rank1">
+                        <option value="">Select one</option>
+                    </select>
 
-      <label for="rank1">Most impactful</label>
-      <select id="rank1">
-        <option value="">Select one</option>
-      </select>
+                    <label for="rank2">Second</label>
+                    <select id="rank2">
+                        <option value="">Select one</option>
+                    </select>
 
-      <label for="rank2">Second</label>
-      <select id="rank2">
-        <option value="">Select one</option>
-      </select>
+                    <label for="rank3">Third</label>
+                    <select id="rank3">
+                        <option value="">Select one</option>
+                    </select>
 
-      <label for="rank3">Third</label>
-      <select id="rank3">
-        <option value="">Select one</option>
-      </select>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(3)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="goNext(3)"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-      <div class="buttons">
-        <button type="button" class="back-btn" onclick="goBack(3)">←Back</button>
-        <button type="button" class="next-btn" onclick="goNext(3)">Next</button>
-      </div>
-      </div>
-    </section>
+            <!-- Step 4: Barrier 1 emotion -->
+            <section class="step" id="step4">
+                <h2>Barrier 1: Emotion match</h2>
+                <div class="step-content-center">
+                    <p id="barrier1-label">
+                        Selected barrier will appear here.
+                    </p>
 
-    <!-- Step 4: Barrier 1 emotion -->
-    <section class="step" id="step4">
-        <h2>Barrier 1: Emotion match</h2>
-        <div class="step-content-center">
-        <p id="barrier1-label">Selected barrier will appear here.</p>
+                    <label for="emotion1">Choose one emotion</label>
+                    <select id="emotion1">
+                        <option value="">Select one</option>
+                        <option value="Anxiety">Anxiety</option>
+                        <option value="Guilt">Guilt</option>
+                        <option value="Frustration">Frustration</option>
+                        <option value="Exhaustion">Exhaustion</option>
+                        <option value="Helplessness">Helplessness</option>
+                        <option value="Loss of confidence">
+                            Loss of confidence
+                        </option>
+                        <option value="Uncertainty">Uncertainty</option>
+                    </select>
 
-        <label for="emotion1">Choose one emotion</label>
-    <select id="emotion1">
-        <option value="">Select one</option>
-        <option value="Anxiety">Anxiety</option>
-        <option value="Guilt">Guilt</option>
-        <option value="Frustration">Frustration</option>
-        <option value="Exhaustion">Exhaustion</option>
-        <option value="Helplessness">Helplessness</option>
-        <option value="Loss of confidence">Loss of confidence</option>
-        <option value="Uncertainty">Uncertainty</option>
-    </select>
+                    <label for="strength1">Emotion strength (1-7)</label>
+                    <input
+                        type="range"
+                        id="strength1"
+                        min="1"
+                        max="7"
+                        value="4"
+                    />
+                    <span id="strength1-value">4</span>
 
-    <label for="strength1">Emotion strength (1-7)</label>
-        <input type="range" id="strength1" min="1" max="7" value="4">
-        <span id="strength1-value">4</span>
+                    <label for="impact1">Effect on return to work (1-7)</label>
+                    <input
+                        type="range"
+                        id="impact1"
+                        min="1"
+                        max="7"
+                        value="4"
+                    />
+                    <span id="impact1-value">4</span>
 
-    <label for="impact1">Effect on return to work (1-7)</label>
-    <input type="range" id="impact1" min="1" max="7" value="4">
-    <span id="impact1-value">4</span>
+                    <p id="step4-error" class="error-message"></p>
 
-    <p id="step4-error" class="error-message"></p>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(4)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="
+                                validateEmotionStep(
+                                    4,
+                                    'emotion1',
+                                    'step4-error',
+                                )
+                            "
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-    <div class="buttons">
-        <button type="button" class="back-btn" onclick="goBack(4)">←Back</button>
-        <button type="button" class="next-btn" onclick="validateEmotionStep(4, 'emotion1', 'step4-error')">Next</button>
-    </div>
-    </div>
-    </section>
+            <!-- Step 5: Barrier 2 emotion -->
+            <section class="step" id="step5">
+                <h2>Barrier 2: Emotion match</h2>
+                <div class="step-content-center">
+                    <p id="barrier2-label">
+                        Selected barrier will appear here.
+                    </p>
 
-    <!-- Step 5: Barrier 2 emotion -->
-    <section class="step" id="step5">
-        <h2>Barrier 2: Emotion match</h2>
-        <div class="step-content-center">
-        <p id="barrier2-label">Selected barrier will appear here.</p>
+                    <label for="emotion2">Choose one emotion</label>
+                    <select id="emotion2">
+                        <option value="">Select one</option>
+                        <option value="Anxiety">Anxiety</option>
+                        <option value="Guilt">Guilt</option>
+                        <option value="Frustration">Frustration</option>
+                        <option value="Exhaustion">Exhaustion</option>
+                        <option value="Helplessness">Helplessness</option>
+                        <option value="Loss of confidence">
+                            Loss of confidence
+                        </option>
+                        <option value="Uncertainty">Uncertainty</option>
+                    </select>
 
-        <label for="emotion2">Choose one emotion</label>
-    <select id="emotion2">
-        <option value="">Select one</option>
-        <option value="Anxiety">Anxiety</option>
-        <option value="Guilt">Guilt</option>
-        <option value="Frustration">Frustration</option>
-        <option value="Exhaustion">Exhaustion</option>
-        <option value="Helplessness">Helplessness</option>
-        <option value="Loss of confidence">Loss of confidence</option>
-        <option value="Uncertainty">Uncertainty</option>
-      
-      </select>
+                    <label for="strength2">Emotion strength (1-7)</label>
+                    <input
+                        type="range"
+                        id="strength2"
+                        min="1"
+                        max="7"
+                        value="4"
+                    />
+                    <span id="strength2-value">4</span>
 
-    <label for="strength2">Emotion strength (1-7)</label>
-    <input type="range" id="strength2" min="1" max="7" value="4">
-    <span id="strength2-value">4</span>
+                    <label for="impact2">Effect on return to work (1-7)</label>
+                    <input
+                        type="range"
+                        id="impact2"
+                        min="1"
+                        max="7"
+                        value="4"
+                    />
+                    <span id="impact2-value">4</span>
 
-    <label for="impact2">Effect on return to work (1-7)</label>
-    <input type="range" id="impact2" min="1" max="7" value="4">
-    <span id="impact2-value">4</span>
+                    <p id="step5-error" class="error-message"></p>
 
-    <p id="step5-error" class="error-message"></p>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(5)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="
+                                validateEmotionStep(
+                                    5,
+                                    'emotion2',
+                                    'step5-error',
+                                )
+                            "
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-    <div class="buttons">
-        <button type="button" class="back-btn" onclick="goBack(5)">←Back</button>
-        <button type="button" class="next-btn" onclick="validateEmotionStep(5, 'emotion2', 'step5-error')">Next</button>
-    </div>
-    </div>
-    </section>
+            <!-- Step 6: Barrier 3 emotion -->
+            <section class="step" id="step6">
+                <h2>Barrier 3: Emotion match</h2>
 
-    <!-- Step 6: Barrier 3 emotion -->
-    <section class="step" id="step6">
-    <h2>Barrier 3: Emotion match</h2>
-    
-    <div class="step-content-center">
-    <p id="barrier3-label">Selected barrier will appear here.</p>
+                <div class="step-content-center">
+                    <p id="barrier3-label">
+                        Selected barrier will appear here.
+                    </p>
 
-    <label for="emotion3">Choose one emotion</label>
-        <select id="emotion3">
-        <option value="">Select one</option>
-        <option value="Anxiety">Anxiety</option>
-        <option value="Guilt">Guilt</option>
-        <option value="Frustration">Frustration</option>
-        <option value="Exhaustion">Exhaustion</option>
-        <option value="Helplessness">Helplessness</option>
-        <option value="Loss of confidence">Loss of confidence</option>
-        <option value="Uncertainty">Uncertainty</option>
-    </select>
+                    <label for="emotion3">Choose one emotion</label>
+                    <select id="emotion3">
+                        <option value="">Select one</option>
+                        <option value="Anxiety">Anxiety</option>
+                        <option value="Guilt">Guilt</option>
+                        <option value="Frustration">Frustration</option>
+                        <option value="Exhaustion">Exhaustion</option>
+                        <option value="Helplessness">Helplessness</option>
+                        <option value="Loss of confidence">
+                            Loss of confidence
+                        </option>
+                        <option value="Uncertainty">Uncertainty</option>
+                    </select>
 
-    <label for="strength3">Emotion strength (1-7)</label>
-    <input type="range" id="strength3" min="1" max="7" value="4">
-    <span id="strength3-value">4</span>
+                    <label for="strength3">Emotion strength (1-7)</label>
+                    <input
+                        type="range"
+                        id="strength3"
+                        min="1"
+                        max="7"
+                        value="4"
+                    />
+                    <span id="strength3-value">4</span>
 
-    <label for="impact3">Effect on return to work (1-7)</label>
-    <input type="range" id="impact3" min="1" max="7" value="4">
-    <span id="impact3-value">4</span>
+                    <label for="impact3">Effect on return to work (1-7)</label>
+                    <input
+                        type="range"
+                        id="impact3"
+                        min="1"
+                        max="7"
+                        value="4"
+                    />
+                    <span id="impact3-value">4</span>
 
-    <p id="step6-error" class="error-message"></p>
+                    <p id="step6-error" class="error-message"></p>
 
-    <div class="buttons">
-        <button type="button" class="back-btn" onclick="goBack(6)">←Back</button>
-        <button type="button" class="next-btn" onclick="validateEmotionStep(6, 'emotion3', 'step6-error')">Next</button>
-    </div>
-    </div>
-    </section>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(6)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="
+                                validateEmotionStep(
+                                    6,
+                                    'emotion3',
+                                    'step6-error',
+                                )
+                            "
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-    <!-- Step 7: Behavioral impact -->
-    <section class="step" id="step7">
-      <h2>What is the main effect of this emotion on your return to work?</h2>
-      
-      <div class="step-content-center">
-      <div class="options-group">
-        <label class="option"><input type="radio" name="behavior" value="Delay applying"> Delay applying</label>
-        <label class="option"><input type="radio" name="behavior" value="Avoid interviews"> Avoid interviews</label>
-        <label class="option"><input type="radio" name="behavior" value="Lower motivation"> Lower motivation</label>
-        <label class="option"><input type="radio" name="behavior" value="Feel distracted"> Feel distracted</label>
-        <label class="option"><input type="radio" name="behavior" value="Stop searching"> Stop searching</label>
-        <label class="option"><input type="radio" name="behavior" value="Need more support"> Need more support</label>
-      </div>
+            <!-- Step 7: Behavioral impact -->
+            <section class="step" id="step7">
+                <h2>
+                    What is the main effect of this emotion on your return to
+                    work?
+                </h2>
 
-      <label for="behavior-why">Why?</label>
-      <textarea id="behavior-why" rows="4" placeholder="Please briefly explain..."></textarea>
+                <div class="step-content-center">
+                    <div class="options-group">
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="behavior"
+                                value="Delay applying"
+                            />
+                            Delay applying</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="behavior"
+                                value="Avoid interviews"
+                            />
+                            Avoid interviews</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="behavior"
+                                value="Lower motivation"
+                            />
+                            Lower motivation</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="behavior"
+                                value="Feel distracted"
+                            />
+                            Feel distracted</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="behavior"
+                                value="Stop searching"
+                            />
+                            Stop searching</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="behavior"
+                                value="Need more support"
+                            />
+                            Need more support</label
+                        >
+                    </div>
 
-      <p id="step7-error" class="error-message"></p>
+                    <label for="behavior-why">Why?</label>
+                    <textarea
+                        id="behavior-why"
+                        rows="4"
+                        placeholder="Please briefly explain..."
+                    ></textarea>
 
-      <div class="buttons">
-        <button type="button" class="back-btn" onclick="goBack(7)">←Back</button>
-        <button type="button" class="next-btn" onclick="validateStep7()">Next</button>
-      </div>
-      </div>
-    </section>
+                    <p id="step7-error" class="error-message"></p>
 
-    <!-- Step 8: Priority support -->
-    <section class="step" id="step8">
-      <h2>If one thing could be improved, what would help you most?</h2>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(7)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="validateStep7()"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-      <div class="step-content-center">
-      <div class="options-group">
-        <label class="option"><input type="radio" name="priority" value="Childcare support"> Childcare support</label>
-        <label class="option"><input type="radio" name="priority" value="Flexible work"> Flexible work</label>
-        <label class="option"><input type="radio" name="priority" value="Confidence building"> Confidence building</label>
-        <label class="option"><input type="radio" name="priority" value="Upskilling"> Upskilling</label>
-        <label class="option"><input type="radio" name="priority" value="Family support"> Family support</label>
-        <label class="option"><input type="radio" name="priority" value="Workplace or policy support"> Workplace or policy support</label>
-      </div>
+            <!-- Step 8: Priority support -->
+            <section class="step" id="step8">
+                <h2>
+                    If one thing could be improved, what would help you most?
+                </h2>
 
-      <div class="buttons">
-        <button type="button" class="back-btn" onclick="goBack(8)">←Back</button>
-        <button type="button" class="next-btn" onclick="goNext(8)">Next</button>
-      </div>
-      </div>
-    </section>
+                <div class="step-content-center">
+                    <div class="options-group">
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="priority"
+                                value="Childcare support"
+                            />
+                            Childcare support</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="priority"
+                                value="Flexible work"
+                            />
+                            Flexible work</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="priority"
+                                value="Confidence building"
+                            />
+                            Confidence building</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="priority"
+                                value="Upskilling"
+                            />
+                            Upskilling</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="priority"
+                                value="Family support"
+                            />
+                            Family support</label
+                        >
+                        <label class="option"
+                            ><input
+                                type="radio"
+                                name="priority"
+                                value="Workplace or policy support"
+                            />
+                            Workplace or policy support</label
+                        >
+                    </div>
 
-    <!-- Step 9: Submit -->
-    <section class="step" id="step9">
-  <div class="step-content-center">
-    <div id="submit-content">
-      <h2>Submit</h2>
-      <p>Thank you for completing the study.</p>
+                    <div class="buttons">
+                        <button
+                            type="button"
+                            class="back-btn"
+                            onclick="goBack(8)"
+                        >
+                            ←Back
+                        </button>
+                        <button
+                            type="button"
+                            class="next-btn"
+                            onclick="goNext(8)"
+                        >
+                            Next
+                        </button>
+                    </div>
+                </div>
+            </section>
 
-      <div class="buttons single">
-        <button type="button" class="next-btn" id="submit-btn" onclick="handleSubmit()">
-          Submit Responses
-        </button>
-      </div>
-    </div>
+            <!-- Step 9: Submit -->
+            <section class="step" id="step9">
+                <div class="step-content-center">
+                    <div id="submit-content">
+                        <h2>Submit</h2>
+                        <p>Thank you for completing the study.</p>
 
-    <div id="success-message" class="success-hidden">
-      <div class="checkmark-draw">
-        <svg class="checkmark-svg" viewBox="0 0 100 100" aria-hidden="true">
-          <path d="M20 52 L42 74 L80 28"></path>
-        </svg>
-      </div>
-      <h2>You have successfully submitted.</h2>
-    </div>
-  </div>
-</section>
-</main>
+                        <div class="buttons single">
+                            <button
+                                type="button"
+                                class="next-btn"
+                                id="submit-btn"
+                                onclick="handleSubmit()"
+                            >
+                                Submit Responses
+                            </button>
+                        </div>
+                    </div>
 
-
-</body>
+                    <div id="success-message" class="success-hidden">
+                        <div class="checkmark-draw">
+                            <svg
+                                class="checkmark-svg"
+                                viewBox="0 0 100 100"
+                                aria-hidden="true"
+                            >
+                                <path d="M20 52 L42 74 L80 28"></path>
+                            </svg>
+                        </div>
+                        <h2>You have successfully submitted.</h2>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
 </html>
