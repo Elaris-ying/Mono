@@ -1,0 +1,51 @@
+.search-field {
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: auto 1fr;
+  margin: 28px 0 36px;
+  padding: 0 22px;
+}
+
+.search-field span {
+  color: #8a9aa2;
+  font-size: 28px;
+}
+
+.search-field input {
+  border: 0;
+  min-height: 58px;
+  outline: 0;
+}
+.journal-form label {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.journal-form label span {
+  color: var(--color-blue);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.journal-form input,
+.journal-form select,
+.journal-form textarea {
+  background: #f8f7f5;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  color: var(--color-ink);
+  min-height: 48px;
+  outline: 0;
+  padding: 14px 16px;
+  width: 100%;
+}
+
+.journal-form textarea {
+  line-height: 1.45;
+  resize: vertical;
+}

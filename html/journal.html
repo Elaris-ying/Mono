@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReBloom | Reflection Journal</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body data-page="plan">
+  <header class="site-header">
+    <a class="brand" href="index.html">ReBloom</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="reflection.html" data-page="reflection">Reflection</a>
+      <a href="plan.html" data-page="plan">My Plan</a>
+      <a href="support.html" data-page="support">Support</a>
+    </nav>
+  </header>
+  <main>
+    <section class="app-screen journal-screen">
+      <a class="back-link" href="plan.html">← Back to My Support Plan</a>
+      <h1>Build a Small Next Step</h1>
+      <p class="screen-intro">Use the guide first, then save a reflection, support need, or small win to return to later.</p>
+
+      <div class="plan-summary guide-strip">
+        <article>
+          <p class="eyebrow">Step 1</p>
+          <h2>Name the signal</h2>
+          <p>Write the barrier without judging it. For example: “Childcare scheduling is making work preparation hard.”</p>
+        </article>
+        <article>
+          <p class="eyebrow">Step 2</p>
+          <h2>Choose a tiny action</h2>
+          <p>Pick one five-minute action: update one CV line, read one checklist, or ask for one support block.</p>
+        </article>
+      </div>
+
+      <div class="journal-layout">
+        <form class="journal-form tool-card" id="journal-form">
+          <span class="module-icon arrow-icon">→</span>
+          <h2>Save a journal entry</h2>
+          <p>Record what happened, what it asked from you, and one next action you can revisit.</p>
+
+          <label>
+            <span>Entry type</span>
+            <select name="type">
+              <option value="signal">Signal</option>
+              <option value="tiny-action">Tiny action</option>
+              <option value="support">Support need</option>
+              <option value="win">Small win</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Title</span>
+            <input name="title" type="text" placeholder="e.g. CV update felt too big">
+          </label>
+
+          <label>
+            <span>Reflection</span>
+            <textarea name="body" rows="7" placeholder="Name the signal, describe the moment, and write one small next step."></textarea>
+          </label>
+
+          <button class="button button-primary" type="submit">Save entry</button>
+        </form>
+
+        <section class="journal-history tool-card">
+          <h2>Saved journal</h2>
+          <p>Filter entries by type and return to them when planning your next step.</p>
+          <div class="filter-row" aria-label="Journal filters">
+            <button class="filter-button is-active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="signal">Signals</button>
+            <button class="filter-button" type="button" data-filter="tiny-action">Tiny actions</button>
+            <button class="filter-button" type="button" data-filter="support">Support</button>
+            <button class="filter-button" type="button" data-filter="win">Wins</button>
+          </div>
+          <div class="journal-list" id="journal-list"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="../js/app.js"></script>
+</body>
+</html>

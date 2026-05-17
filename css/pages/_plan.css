@@ -1,0 +1,28 @@
+.plan-summary {
+  display: grid;
+  gap: 22px;
+  margin: 30px 0;
+}
+
+.plan-summary article,
+.tool-card {
+  padding: 30px;
+}
+
+.plan-summary article {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+}
+
+.plan-summary h2 {
+  font-size: 34px;
+}
+
+blockquote {
+  border-left: 5px solid var(--color-peach);
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  padding-left: 18px;
+}

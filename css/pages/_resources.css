@@ -1,0 +1,36 @@
+.resource-browser {
+  display: grid;
+  gap: 30px;
+  padding: 28px;
+}
+
+.resource-browser h2,
+.quick-modules h2 {
+  color: var(--color-blue);
+  font-size: 16px;
+}
+.quick-modules {
+  margin-top: 36px;
+}
+
+.quick-modules article {
+  align-items: center;
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+  padding: 22px;
+}
+
+.quick-modules .module-tag {
+  border-radius: 14px;
+  color: var(--color-blue);
+  display: inline-block;
+  font-weight: 800;
+  padding: 16px 22px;
+}
+
+.quick-modules a {
+  color: var(--color-blue);
+  font-weight: 800;
+  padding: 12px 0;
+}

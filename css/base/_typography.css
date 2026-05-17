@@ -1,0 +1,64 @@
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(40px, 7vw, 74px);
+  letter-spacing: 0;
+  line-height: 0.98;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: clamp(30px, 4vw, 58px);
+  line-height: 1.05;
+}
+
+h3 {
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.hero-lead {
+  font-size: clamp(26px, 4vw, 42px);
+  line-height: 1.1;
+  margin-bottom: 8px;
+}
+.eyebrow {
+  color: var(--color-blue);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+.tiny-note,
+.prototype-note {
+  color: var(--color-muted);
+  font-size: 12px;
+  margin-top: 14px;
+}
+.screen-copy {
+  max-width: 620px;
+}
+
+.screen-copy h1,
+.app-screen > h1 {
+  font-size: clamp(38px, 5vw, 48px);
+  line-height: 1.08;
+}
+
+.screen-intro,
+#step-copy {
+  color: #4f4f4f;
+  font-size: 18px;
+}
+.back-link {
+  color: var(--color-blue);
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}

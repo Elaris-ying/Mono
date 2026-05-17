@@ -1,0 +1,14 @@
+.view {
+  display: none;
+}
+
+.view.is-visible {
+  display: block;
+}
+.section-inner,
+.section,
+.app-screen {
+  margin: 0 auto;
+  max-width: var(--max);
+  padding: 64px 24px;
+}
