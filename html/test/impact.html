@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReBloom | Impact Mapping</title>
+  <link rel="stylesheet" href="../../css/pages/test-impact.css">
+</head>
+<body data-page="reflection">
+  <header class="site-header">
+    <a class="brand" href="../index.html">ReBloom</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html" data-page="home">Home</a>
+      <a href="barrier.html" data-page="reflection">Reflection</a>
+      <a href="../my_plan/plan_index.html" data-page="plan">My Plan</a>
+      <a href="../support.html" data-page="support">Support</a>
+    </nav>
+  </header>
+
+  <main class="app-screen impact-screen" id="impact-screen">
+    <div class="reflection-art" aria-hidden="true">
+      <img src="../../assets/images/barrier-selection-illustration.png?v=2" alt="">
+    </div>
+
+    <section class="screen-copy">
+      <h1>How is this affecting<br>your return-to-work journey?</h1>
+      <p>Map the emotional impact of your selected barriers before receiving support suggestions.</p>
+      <p class="step-label">Step 3 of 4 · Impact Mapping</p>
+      <div class="progress-track" aria-hidden="true"><span></span></div>
+      <p class="step-map">Barriers → Emotions → Impact → Support</p>
+    </section>
+
+    <section class="impact-layout" aria-label="Impact mapping">
+      <aside class="impact-card selected-barriers-panel">
+        <h2>Your reflection so far</h2>
+        <p>Selected barriers and emotions</p>
+        <div class="selected-barrier-list" id="impact-barrier-list"></div>
+      </aside>
+
+      <section class="impact-card impact-mapping-panel">
+        <h2>Impact mapping</h2>
+        <p class="panel-kicker">Current focus</p>
+        <div class="current-barrier">
+          <span id="impact-current-number">1</span>
+          <strong id="impact-current-title">Childcare responsibilities</strong>
+        </div>
+        <p id="impact-current-emotions">Emotions selected: Anxiety, Guilt</p>
+
+        <h3>How strong is the impact?</h3>
+        <p>Rate the overall emotional pressure from 1 to 7.</p>
+        <div class="impact-slider-wrap">
+          <input id="impact-intensity" type="range" min="1" max="7" value="6" aria-label="Impact intensity">
+          <output id="impact-intensity-output" for="impact-intensity">6</output>
+        </div>
+        <div class="impact-scale" aria-hidden="true">
+          <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+        </div>
+
+        <h3>Which areas are affected?</h3>
+        <div class="impact-area-grid" id="impact-area-grid"></div>
+        <div class="impact-save-row">
+          <p id="impact-save-note">Choose at least one area, then save this barrier.</p>
+          <button class="button button-primary" id="save-next-impact" type="button">Save &amp; next barrier</button>
+        </div>
+      </section>
+
+      <aside class="impact-card impact-summary-panel">
+        <h2>Impact summary</h2>
+        <dl class="impact-summary-list">
+          <dt>Current barrier</dt>
+          <dd id="impact-summary-barrier">Childcare responsibilities</dd>
+          <dt>Emotional impact</dt>
+          <dd id="impact-summary-emotions">Anxiety, Guilt</dd>
+          <dt>Intensity</dt>
+          <dd id="impact-summary-intensity">6 / 7 · High impact</dd>
+          <dt>Affected areas</dt>
+          <dd id="impact-summary-areas">Confidence, Energy</dd>
+        </dl>
+        <p class="summary-note">This step helps ReBloom suggest support based on emotional impact.</p>
+      </aside>
+    </section>
+
+    <div class="impact-bottom-actions">
+      <a class="button button-text" href="emotion.html">Back</a>
+      <a class="button button-primary" id="impact-continue-step" href="support.html">Continue</a>
+    </div>
+  </main>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

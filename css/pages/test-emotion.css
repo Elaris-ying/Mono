@@ -1,0 +1,368 @@
+@import "../base/_variables.css";
+@import "../base/_reset.css";
+@import "../base/_typography.css";
+@import "../base/_layout.css";
+@import "../components/_navigation.css";
+@import "../components/_button.css";
+@import "../components/_card.css";
+@import "../components/_form.css";
+@import "./responsive.css";
+
+body {
+  background: var(--color-bg);
+}
+
+.app-screen {
+  min-height: calc(100vh - var(--header-h));
+  overflow: hidden;
+  position: relative;
+}
+
+.emotion-screen {
+  max-width: 1120px;
+  padding: 28px 0 58px;
+}
+
+.emotion-screen::before,
+.emotion-screen::after {
+  display: none;
+}
+
+.reflection-art {
+  height: 330px;
+  pointer-events: none;
+  position: absolute;
+  right: -4px;
+  top: 55px;
+  width: 420px;
+  z-index: 0;
+}
+
+.reflection-art img {
+  display: block;
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.emotion-screen .screen-copy,
+.emotion-layout,
+.emotion-bottom-actions {
+  position: relative;
+  z-index: 1;
+}
+
+.emotion-screen .screen-copy {
+  max-width: 620px;
+}
+
+.emotion-screen .screen-copy h1 {
+  font-size: 40px;
+  line-height: 1.05;
+  margin-bottom: 8px;
+}
+
+.emotion-screen .screen-copy > p:first-of-type {
+  color: #4f4f4f;
+  font-size: 17px;
+  margin-bottom: 17px;
+}
+
+.step-label {
+  color: var(--color-blue);
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.progress-track {
+  background: #dedbd6;
+  border-radius: 999px;
+  height: 8px;
+  margin-bottom: 12px;
+  max-width: 420px;
+  overflow: hidden;
+}
+
+.progress-track span {
+  background: var(--color-peach);
+  display: block;
+  height: 100%;
+  width: 50%;
+}
+
+.step-map {
+  color: var(--color-blue);
+  font-size: 14px;
+  font-weight: 800;
+  margin-top: 0;
+}
+
+.emotion-layout {
+  align-items: start;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 255px minmax(420px, 1fr) 315px;
+  margin-top: 30px;
+}
+
+.emotion-card {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  padding: 24px 28px;
+}
+
+.emotion-card h2 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.emotion-card > p,
+.panel-kicker,
+.emotion-save-row p,
+.summary-note {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.selected-barrier-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.barrier-tab {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  color: inherit;
+  cursor: pointer;
+  display: grid;
+  gap: 8px;
+  grid-template-columns: 26px 1fr;
+  min-height: 82px;
+  padding: 14px 14px 14px 12px;
+  text-align: left;
+}
+
+.barrier-tab.is-active {
+  background: var(--color-peach-soft);
+  border-color: var(--color-peach);
+}
+
+.barrier-tab span {
+  align-items: center;
+  background: #d6dfcf;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  font-size: 11px;
+  font-weight: 800;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+}
+
+.barrier-tab.is-active span {
+  background: var(--color-peach);
+}
+
+.barrier-tab strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.14;
+}
+
+.barrier-tab small {
+  color: var(--color-muted);
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  margin-top: 7px;
+}
+
+.barrier-reflection-panel {
+  min-height: 330px;
+}
+
+.current-barrier {
+  align-items: center;
+  display: flex;
+  gap: 14px;
+  margin: 14px 0 10px;
+}
+
+.current-barrier span {
+  background: var(--color-peach);
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  font-size: 0;
+  height: 24px;
+  width: 24px;
+}
+
+.current-barrier strong {
+  font-size: 16px;
+}
+
+.barrier-reflection-panel h3 {
+  font-size: 16px;
+  margin: 14px 0 6px;
+}
+
+.emotion-chip-grid {
+  border-bottom: 1px solid var(--color-line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 14px;
+  margin-top: 20px;
+  padding-bottom: 26px;
+}
+
+.emotion-chip {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  color: var(--color-blue);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 800;
+  min-height: 32px;
+  padding: 8px 16px;
+}
+
+.emotion-chip.is-selected {
+  background: var(--color-peach-soft);
+  border-color: var(--color-peach);
+  color: #b46e47;
+}
+
+.emotion-save-row {
+  align-items: center;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1fr auto;
+  margin-top: 16px;
+}
+
+.emotion-save-row p {
+  margin-bottom: 4px;
+}
+
+.emotion-save-row .button {
+  min-width: 165px;
+}
+
+.emotion-screen .button-primary:disabled,
+.emotion-screen .button-primary.is-disabled {
+  background: #d8d4ce;
+  box-shadow: none;
+  color: #88817a;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.emotion-screen a.button-primary.is-disabled {
+  pointer-events: none;
+}
+
+.summary-list {
+  border-top: 1px solid var(--color-line);
+  display: grid;
+  gap: 22px;
+  margin: 18px 0 24px;
+  padding-top: 22px;
+}
+
+.summary-item strong {
+  color: var(--color-green);
+  display: block;
+  font-size: 12px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.summary-item span {
+  display: block;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.summary-note {
+  border-top: 1px solid var(--color-line);
+  padding-top: 18px;
+}
+
+.emotion-bottom-actions {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+  justify-content: flex-end;
+  margin-top: 12px;
+  padding-right: 38px;
+}
+
+.emotion-bottom-actions .button-primary {
+  min-width: 152px;
+}
+
+@media (max-width: 1039px) {
+  .emotion-screen {
+    padding-inline: 24px;
+  }
+
+  .emotion-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .selected-barrier-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .emotion-bottom-actions {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 719px) {
+  .emotion-screen {
+    padding: 32px 22px 50px;
+  }
+
+  .reflection-art {
+    height: 220px;
+    opacity: 0.7;
+    right: -118px;
+    top: 54px;
+    width: 280px;
+  }
+
+  .emotion-screen .screen-copy h1 {
+    font-size: 36px;
+  }
+
+  .selected-barrier-list {
+    grid-template-columns: 1fr;
+  }
+
+  .emotion-card {
+    padding: 22px;
+  }
+
+  .emotion-save-row {
+    grid-template-columns: 1fr;
+  }
+
+  .emotion-save-row .button,
+  .emotion-bottom-actions .button {
+    width: 100%;
+  }
+
+  .emotion-bottom-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+}

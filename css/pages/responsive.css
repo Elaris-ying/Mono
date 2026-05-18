@@ -69,6 +69,20 @@
   }
 }
 
+@media (max-width: 1039px) {
+  .reflection-screen .reflection-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reflection-screen .choice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reflection-screen .selection-panel {
+    max-width: none;
+  }
+}
+
 @media (max-width: 719px) {
   .site-header {
     padding-inline: 22px;
@@ -110,6 +124,35 @@
   }
 
   .choice-card::before {
+    left: 24px;
+    top: 26px;
+  }
+
+  .reflection-screen {
+    padding: 32px 22px 50px;
+  }
+
+  .reflection-screen::after {
+    height: 280px;
+    right: -150px;
+    top: 28px;
+    width: 280px;
+  }
+
+  .reflection-screen .screen-copy h1 {
+    font-size: 36px;
+  }
+
+  .reflection-screen .choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reflection-screen .choice-card {
+    min-height: 120px;
+    padding: 24px 20px 22px 64px;
+  }
+
+  .reflection-screen .choice-card::before {
     left: 24px;
     top: 26px;
   }

@@ -10,10 +10,14 @@
 @import "./components/_card.css";
 @import "./components/_form.css";
 
-@import "./pages/_home.css";
-@import "./pages/_reflection.css";
-@import "./pages/_plan.css";
-@import "./pages/_support.css";
-@import "./pages/_resources.css";
-@import "./pages/_journal.css";
-@import "./pages/_responsive.css";
+@import "./pages/index.css";
+@import "./pages/support.css";
+@import "./pages/test-barrier.css";
+@import "./pages/test-emotion.css";
+@import "./pages/test-impact.css";
+@import "./pages/test_support.css";
+@import "./pages/my-plan-plan-index.css";
+@import "./pages/my-plan-micro-step-action-centre.css";
+@import "./pages/my-plan-identity-skills-hub.css";
+@import "./pages/my-plan-support-relational-network.css";
+@import "./pages/responsive.css";

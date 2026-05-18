@@ -1,0 +1,327 @@
+@import "../base/_variables.css";
+@import "../base/_reset.css";
+@import "../base/_typography.css";
+@import "../base/_layout.css";
+@import "../components/_navigation.css";
+@import "../components/_button.css";
+@import "../components/_card.css";
+@import "../components/_form.css";
+@import "./responsive.css";
+
+body {
+  background: var(--color-bg);
+}
+
+.app-screen {
+  min-height: calc(100vh - var(--header-h));
+  overflow: hidden;
+  position: relative;
+}
+
+.reflection-screen {
+  max-width: 1104px;
+  min-height: calc(100vh - var(--header-h));
+  padding: 33px 0 58px;
+}
+
+.reflection-screen::before,
+.reflection-screen::after {
+  display: none;
+}
+
+.reflection-art {
+  height: 330px;
+  pointer-events: none;
+  position: absolute;
+  right: -4px;
+  top: 55px;
+  width: 420px;
+  z-index: 0;
+}
+
+.reflection-art img {
+  display: block;
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.reflection-screen .screen-copy,
+.reflection-screen .reflection-layout {
+  position: relative;
+  z-index: 1;
+}
+
+.reflection-screen .screen-copy {
+  max-width: 620px;
+}
+
+.reflection-screen .screen-copy h1 {
+  font-size: 42px;
+  line-height: normal;
+  margin-bottom: 4px;
+}
+
+.reflection-screen #step-copy {
+  color: #4f4f4f;
+  font-size: 18px;
+  line-height: normal;
+  margin-bottom: 17px;
+}
+
+.reflection-screen .step-label {
+  margin-bottom: 12px;
+}
+
+.step-label {
+  color: var(--color-blue);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.progress-track {
+  background: #dedbd6;
+  border-radius: 999px;
+  height: 8px;
+  margin-bottom: 12px;
+  max-width: 420px;
+  overflow: hidden;
+}
+
+.progress-track span {
+  background: var(--color-peach);
+  display: block;
+  height: 100%;
+  width: 25%;
+}
+
+.step-map {
+  color: var(--color-blue);
+  font-size: 14px;
+  font-weight: 800;
+  margin-top: 0;
+}
+
+.reflection-screen .reflection-layout {
+  align-items: start;
+  display: grid;
+  gap: 40px;
+  grid-template-columns: 760px 275px;
+  margin-top: 55px;
+}
+
+.reflection-screen .choice-grid {
+  display: grid;
+  gap: 22px 20px;
+  grid-template-columns: repeat(3, 240px);
+}
+
+.reflection-screen .choice-card {
+  appearance: none;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  color: inherit;
+  cursor: pointer;
+  min-height: 118px;
+  padding: 18px 16px 16px 53px;
+  position: relative;
+  text-align: left;
+  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.reflection-screen .choice-card:hover {
+  transform: translateY(-1px);
+}
+
+.reflection-screen .choice-card::before {
+  align-items: center;
+  background: #dfe6e8;
+  border-radius: 50%;
+  color: #fff;
+  content: "";
+  display: flex;
+  font-size: 12px;
+  font-weight: 800;
+  height: 24px;
+  justify-content: center;
+  left: 16px;
+  position: absolute;
+  top: 18px;
+  width: 24px;
+}
+
+.reflection-screen .choice-card.is-selected {
+  background: var(--color-peach-soft);
+  border-color: var(--color-peach);
+}
+
+.reflection-screen .choice-card.is-selected::before {
+  background: var(--color-peach);
+  content: attr(data-order);
+}
+
+.reflection-screen .choice-card strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: normal;
+}
+
+.reflection-screen .choice-card span {
+  color: var(--color-muted);
+  display: block;
+  font-size: 12.5px;
+  line-height: normal;
+  margin-top: 5px;
+}
+
+.reflection-screen .selection-panel {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  min-height: 288px;
+  padding: 24px 26px;
+}
+
+.reflection-screen .selection-panel h2 {
+  font-size: 20px;
+  margin-bottom: 0;
+}
+
+.reflection-screen .selection-panel ol {
+  border-top: 1px solid var(--color-line);
+  display: grid;
+  gap: 18px;
+  list-style: none;
+  margin: 16px 0 20px;
+  min-height: 130px;
+  padding: 22px 0 0;
+}
+
+.reflection-screen .selection-panel li {
+  align-items: center;
+  display: grid;
+  font-size: 13px;
+  gap: 12px;
+  grid-template-columns: 24px 1fr;
+  line-height: 1.18;
+}
+
+.reflection-screen .selection-panel li::before {
+  align-items: center;
+  background: var(--color-peach);
+  border-radius: 50%;
+  color: #fff;
+  content: attr(data-order);
+  display: flex;
+  font-size: 12px;
+  font-weight: 800;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+}
+
+.selection-empty {
+  color: var(--color-muted);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.reflection-screen .selection-panel .selection-empty {
+  display: block;
+}
+
+.reflection-screen .selection-panel .selection-empty::before {
+  display: none;
+}
+
+.reflection-screen #panel-note {
+  color: #6a6a6a;
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.panel-actions {
+  align-items: center;
+  display: flex;
+  gap: 18px;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.reflection-screen .panel-actions .button-primary {
+  min-width: 148px;
+}
+
+.reflection-screen .panel-actions .button-primary:disabled,
+.reflection-screen .panel-actions .button-primary.is-disabled {
+  background: #d8d4ce;
+  box-shadow: none;
+  color: #88817a;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+@media (max-width: 1039px) {
+  .reflection-screen {
+    padding-inline: 24px;
+  }
+
+  .reflection-screen .reflection-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .reflection-screen .choice-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reflection-screen .selection-panel {
+    max-width: none;
+  }
+}
+
+@media (max-width: 719px) {
+  .reflection-screen {
+    padding: 32px 22px 50px;
+  }
+
+  .reflection-screen::before {
+    display: none;
+  }
+
+  .reflection-screen::after {
+    display: none;
+  }
+
+  .reflection-art {
+    height: 220px;
+    opacity: 0.7;
+    right: -118px;
+    top: 54px;
+    width: 280px;
+  }
+
+  .reflection-screen .screen-copy h1 {
+    font-size: 36px;
+  }
+
+  .reflection-screen .choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reflection-screen .choice-card {
+    min-height: 120px;
+    padding: 24px 20px 22px 64px;
+  }
+
+  .reflection-screen .choice-card::before {
+    left: 24px;
+    top: 26px;
+  }
+
+  .panel-actions {
+    align-items: stretch;
+    flex-direction: column-reverse;
+  }
+}

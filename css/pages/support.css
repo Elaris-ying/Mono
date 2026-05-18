@@ -1,0 +1,50 @@
+@import "../base/_variables.css";
+@import "../base/_reset.css";
+@import "../base/_typography.css";
+@import "../base/_layout.css";
+@import "../components/_navigation.css";
+@import "../components/_button.css";
+@import "../components/_card.css";
+@import "../components/_form.css";
+@import "./responsive.css";
+
+.network-map {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(2, 70px);
+  justify-content: start;
+  margin: 20px 0;
+}
+
+.network-map span {
+  align-items: center;
+  background: var(--color-peach-soft);
+  border-radius: 50%;
+  color: #9b5e43;
+  display: flex;
+  font-size: 12px;
+  font-weight: 800;
+  height: 48px;
+  justify-content: center;
+  width: 48px;
+}
+
+.network-map span:nth-child(2) {
+  background: var(--color-green-soft);
+  color: #6f805e;
+}
+
+.network-map span:nth-child(3) {
+  background: var(--color-blue-soft);
+  color: var(--color-blue);
+}
+
+.support-circle {
+  margin: 26px 0 34px;
+  padding: 24px 30px;
+}
+
+.support-circle h2 {
+  color: var(--color-blue);
+  font-size: 15px;
+}

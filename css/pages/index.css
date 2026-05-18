@@ -1,0 +1,367 @@
+@import "../base/_variables.css";
+@import "../base/_reset.css";
+@import "../base/_typography.css";
+@import "../base/_layout.css";
+@import "../components/_navigation.css";
+@import "../components/_button.css";
+@import "../components/_card.css";
+@import "../components/_form.css";
+@import "./responsive.css";
+
+.home-hero {
+  align-items: center;
+  background:
+    linear-gradient(90deg, rgba(247, 245, 242, 0.98) 0%, rgba(247, 245, 242, 0.92) 36%, rgba(247, 245, 242, 0.12) 62%, rgba(247, 245, 242, 0) 100%),
+    url("../../assets/images/home-hero-bg.jpeg") right center / auto 100% no-repeat;
+  --hero-copy-width: min(52vw, 820px);
+  --hero-mask-width: calc(var(--hero-copy-width) + clamp(88px, 8vw, 150px));
+  display: grid;
+  min-height: 760px;
+  overflow: hidden;
+  padding: 0 clamp(26px, 7vw, 170px);
+  position: relative;
+}
+
+.home-hero::before {
+  background: rgba(255, 252, 246, 0.86);
+  border-radius: 0 0 58% 0;
+  content: "";
+  inset: 0 auto 0 0;
+  pointer-events: none;
+  position: absolute;
+  width: var(--hero-mask-width);
+  z-index: 1;
+}
+
+.home-hero::after {
+  background: var(--color-peach);
+  border-radius: 58% 42% 0 0;
+  bottom: 0;
+  content: "";
+  height: 118px;
+  left: 0;
+  opacity: 0.72;
+  pointer-events: none;
+  position: absolute;
+  width: 142px;
+  z-index: 1;
+}
+
+.hero-copy {
+  max-width: var(--hero-copy-width);
+  position: relative;
+  z-index: 3;
+}
+
+.hero-copy h1 {
+  color: var(--color-ink);
+  font-size: clamp(54px, 5.1vw, 88px);
+  margin-bottom: 12px;
+  max-width: var(--hero-copy-width);
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
+.hero-copy > p:not(.hero-lead) {
+  max-width: 470px;
+}
+
+.hero-copy .button {
+  margin-top: 18px;
+}
+
+.hero-graphic {
+  display: none;
+}
+
+.hero-ring,
+.hero-swoosh {
+  display: block;
+  position: absolute;
+}
+
+.hero-ring {
+  border-radius: 50%;
+}
+
+.hero-ring-green {
+  background: rgba(163, 177, 138, 0.45);
+  height: 735px;
+  right: 0;
+  top: 55px;
+  width: 735px;
+}
+
+.hero-ring-blue {
+  border: 52px solid rgba(79, 109, 122, 0.78);
+  height: 360px;
+  right: 130px;
+  top: 240px;
+  width: 360px;
+}
+
+.hero-ring-peach {
+  border: 18px solid rgba(239, 168, 120, 0.8);
+  height: 190px;
+  right: -48px;
+  top: 138px;
+  transform: rotate(15deg);
+  width: 500px;
+}
+
+.hero-ring-light {
+  background: rgba(255, 255, 255, 0.34);
+  height: 300px;
+  right: 190px;
+  top: 248px;
+  width: 300px;
+}
+
+.hero-swoosh {
+  background: rgba(255, 255, 255, 0.62);
+  border-radius: 999px;
+  height: 20px;
+  transform: rotate(28deg);
+}
+
+.hero-swoosh-one {
+  right: 80px;
+  top: 315px;
+  width: 250px;
+}
+
+.hero-swoosh-two {
+  right: 94px;
+  top: 392px;
+  width: 360px;
+}
+
+.bio-section {
+  background: var(--color-blue);
+  color: #fff;
+  padding: 76px 0 86px;
+}
+
+.bio-grid {
+  align-items: center;
+  display: grid;
+  gap: 54px;
+  grid-template-columns: minmax(0, 0.84fr) minmax(420px, 1fr);
+}
+
+.eyebrow {
+  color: var(--color-blue);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.bio-section .eyebrow,
+.chart-card .eyebrow,
+.bio-section strong {
+  color: var(--color-green);
+}
+
+.bio-copy p:not(.eyebrow) {
+  max-width: 470px;
+}
+
+.bio-copy h2 {
+  color: #fff;
+}
+
+.chart-card {
+  min-height: 590px;
+}
+
+.center,
+.action-roadmap {
+  text-align: center;
+}
+
+.action-roadmap {
+  padding-bottom: 92px;
+  padding-top: 72px;
+}
+
+.section-intro {
+  margin-inline: auto;
+  max-width: 860px;
+}
+
+.module-grid,
+.plan-grid,
+.support-card-grid {
+  display: grid;
+  gap: 22px;
+  margin: 36px 0;
+}
+
+.module-card {
+  min-height: 370px;
+}
+
+.module-card .module-icon,
+.module-card .pill {
+  vertical-align: middle;
+}
+
+.module-card .module-icon {
+  margin-bottom: 30px;
+  margin-right: 12px;
+}
+
+.module-card .pill {
+  margin-bottom: 30px;
+}
+
+.positioning {
+  align-items: center;
+  display: grid;
+  gap: 34px;
+  grid-template-columns: minmax(300px, 0.78fr) minmax(420px, 1fr);
+  padding-bottom: 92px;
+  padding-top: 120px;
+  position: relative;
+}
+
+.positioning::before,
+.positioning::after,
+.app-screen::after {
+  background: rgba(163, 177, 138, 0.16);
+  border-radius: 50%;
+  content: "";
+  height: 260px;
+  position: absolute;
+  right: -120px;
+  top: 30px;
+  width: 260px;
+  z-index: -1;
+}
+
+.positioning {
+  overflow: hidden;
+}
+
+.positioning h2 {
+  color: var(--color-blue-dark);
+  font-size: clamp(48px, 8vw, 72px);
+}
+
+.positioning h2 span {
+  color: var(--color-peach);
+}
+
+.position-lead {
+  font-size: 20px;
+  max-width: 430px;
+}
+
+.value-strip {
+  grid-column: 1 / -1;
+  margin: 34px auto 0;
+  max-width: 850px;
+}
+
+@media (max-width: 1039px) {
+  .home-hero {
+    min-height: 720px;
+    --hero-copy-width: min(58vw, 620px);
+    --hero-mask-width: calc(var(--hero-copy-width) + 92px);
+  }
+
+  .home-hero::before {
+    width: var(--hero-mask-width);
+  }
+
+  .bio-grid,
+  .positioning {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 719px) {
+  .home-hero {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(247, 245, 242, 0.98) 0%,
+        rgba(247, 245, 242, 0.98) calc(var(--hero-image-top) - 150px),
+        rgba(247, 245, 242, 0.2) var(--hero-image-top),
+        rgba(247, 245, 242, 0) calc(var(--hero-image-top) + 120px)
+      ),
+      url("../../assets/images/home-hero-bg.jpeg") center var(--hero-image-top) / 100% auto no-repeat,
+      #f7f5f2;
+    align-items: start;
+    min-height: calc(var(--hero-image-top) + 66.67vw);
+    padding: 78px clamp(26px, 7vw, 44px) 260px;
+    --hero-copy-width: 100%;
+    --hero-image-top: clamp(470px, 84vw, 520px);
+    --hero-mask-width: 100%;
+  }
+
+  .home-hero::before {
+    display: none;
+  }
+
+  .home-hero::after {
+    height: 118px;
+    opacity: 0.62;
+    width: 118px;
+  }
+
+  .hero-copy {
+    max-width: 100%;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(42px, 11.5vw, 60px);
+    max-width: 100%;
+  }
+
+  .hero-copy > p:not(.hero-lead) {
+    max-width: 100%;
+  }
+
+  .hero-copy .button {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-ring-green {
+    height: 420px;
+    width: 420px;
+  }
+
+  .hero-ring-blue {
+    border-width: 34px;
+    height: 190px;
+    right: 86px;
+    top: 138px;
+    width: 190px;
+  }
+
+  .hero-ring-peach {
+    height: 105px;
+    right: -62px;
+    top: 80px;
+    width: 300px;
+  }
+
+  .hero-ring-light {
+    height: 150px;
+    right: 120px;
+    top: 145px;
+    width: 150px;
+  }
+
+  .bio-section {
+    padding-block: 54px;
+  }
+
+  .chart-card {
+    min-height: auto;
+    padding: 22px;
+  }
+}

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ReBloom | Home</title>
-  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/pages/index.css">
 </head>
 <body data-page="home">
   <header class="site-header">
@@ -12,22 +12,27 @@
     <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="site-nav" aria-label="Primary navigation">
       <a href="index.html" data-page="home">Home</a>
-      <a href="reflection.html" data-page="reflection">Reflection</a>
-      <a href="plan.html" data-page="plan">My Plan</a>
+      <a href="test/barrier.html" data-page="reflection">Reflection</a>
+      <a href="my_plan/plan_index.html" data-page="plan">My Plan</a>
       <a href="support.html" data-page="support">Support</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero-section">
+    <section class="home-hero">
       <div class="hero-copy">
         <h1>You are more than<br>a career gap.</h1>
         <p class="hero-lead">Your return starts here.</p>
         <p>Rebuild your confidence, map your barriers, and prepare your next step at your own pace.</p>
-        <a class="button button-primary" href="reflection.html">Start My Return Plan</a>
+        <a class="button button-primary" href="test/barrier.html">Start My Return Plan</a>
       </div>
-      <div class="hero-orbit" aria-hidden="true">
-        <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="orbit orbit-three"></span><span class="orbit orbit-four"></span>
+      <div class="hero-graphic" aria-hidden="true">
+        <span class="hero-ring hero-ring-green"></span>
+        <span class="hero-ring hero-ring-blue"></span>
+        <span class="hero-ring hero-ring-peach"></span>
+        <span class="hero-ring hero-ring-light"></span>
+        <span class="hero-swoosh hero-swoosh-one"></span>
+        <span class="hero-swoosh hero-swoosh-two"></span>
       </div>
     </section>
 
@@ -42,20 +47,25 @@
             <span>of new mothers delayed their job-search plans due to emotional overload during the postpartum period.</span>
           </div>
         </article>
+
         <article class="chart-card">
           <p class="eyebrow">Biological Feedback Map</p>
           <h3>Hormonal signals, emotional overload, and confidence perception</h3>
-          <div class="line-chart" aria-label="Decorative feedback line chart">
-            <span class="line estrogen"></span><span class="line anxiety"></span><span class="line confidence"></span>
-            <span class="chart-label label-one">Estrogen Levels</span><span class="chart-label label-two">Anxiety Signal</span><span class="chart-label label-three">Confidence State</span>
+          <div class="line-chart" aria-label="Biological feedback map">
+            <span class="line estrogen"></span>
+            <span class="line anxiety"></span>
+            <span class="line confidence"></span>
+            <span class="chart-label label-one">Estrogen Levels</span>
+            <span class="chart-label label-two">Anxiety Signal</span>
+            <span class="chart-label label-three">Confidence State</span>
           </div>
           <p class="eyebrow">Data-driven reasons for delay</p>
           <div class="reason-grid">
-            <span><strong>27.17%</strong> Confidence loss</span>
-            <span><strong>49%</strong> lower callback rate</span>
-            <span>Hormonal fluctuations<br><strong>Biological misattribution</strong></span>
-            <span><strong>34.1%</strong> Caregiving load</span>
-            <span class="wide"><strong>17.34%</strong> fear their skills are outdated after a career break</span>
+            <span><b>Confidence loss</b><strong>27.17%</strong></span>
+            <span><b>Hiring Penalty</b><strong>49%</strong> lower callback rate</span>
+            <span><b>Hormonal fluctuations</b><strong>Biological misattribution</strong></span>
+            <span><b>Caregiving Load</b><strong>34.1%</strong></span>
+            <span class="wide"><b>Skill Obsolescence Anxiety</b><strong>17.34%</strong> fear their skills are outdated after a career break</span>
           </div>
         </article>
       </div>
@@ -67,33 +77,36 @@
       <p class="section-intro">From emotional clarity to practical career rebuilding, each module helps you move forward without pressure.</p>
       <div class="module-grid">
         <article class="module-card">
-          <span class="pill pill-green">Free</span><span class="module-icon">+</span>
+          <span class="module-icon">+</span>
+          <span class="pill pill-green">Free</span>
           <h3>Status Audit</h3>
-          <p>Identify anxiety signals and map possible biological factors before self-blame takes over.</p>
-          <strong>Biological mapping · Emotional clarity</strong>
-          <small>Helps reduce guilt and self-blame.</small>
+          <p>Identify anxiety signals and map possible biological factors before self-blame takes over. Understand what is happening with clarity.</p>
+          <strong>Biological mapping &middot; Emotional clarity</strong>
+          <small>Helps reduce guilt and self-blame (23.7%).</small>
         </article>
         <article class="module-card">
-          <span class="pill pill-peach">Start Plan</span><span class="module-icon arrow-icon">→</span>
+          <span class="module-icon arrow-icon">&rarr;</span>
+          <span class="pill pill-peach">Start Plan</span>
           <h3>Micro-step Roadmap</h3>
           <p>Break the return process into five-minute daily experiments and rebuild self-efficacy through one small win at a time.</p>
-          <strong>5-minute tasks · Decision support</strong>
-          <small>Addresses delayed job applications.</small>
+          <strong>5-minute tasks &middot; Decision support</strong>
+          <small>Addresses delayed job applications (~30%).</small>
         </article>
         <article class="module-card">
-          <span class="pill pill-blue">Start Plan</span><span class="module-icon growth-icon">⌁</span>
+          <span class="module-icon growth-icon">⌁</span>
+          <span class="pill pill-blue">Start Plan</span>
           <h3>Identity &amp; Skills</h3>
           <p>Re-frame caregiving, multitasking, and stress resilience as transferable career strengths with scripts and learning support.</p>
-          <strong>Career scripts · Skill reframing</strong>
-          <small>Addresses skill obsolescence anxiety.</small>
+          <strong>Career scripts &middot; Skill reframing</strong>
+          <small>Addresses 17.34% skill obsolescence anxiety.</small>
         </article>
       </div>
-      <a class="button button-primary" href="reflection.html">View My First Step</a>
+      <a class="button button-secondary" href="test/barrier.html">View My First Step</a>
       <p class="tiny-note">Included in your one-time access.</p>
     </section>
 
     <section class="section positioning">
-      <div>
+      <div class="position-copy">
         <p class="eyebrow">Why This Platform</p>
         <h2>Not another<br>job board<span>.</span></h2>
         <p class="position-lead">A guided preparation system for mothers before they return to work.</p>
@@ -101,9 +114,9 @@
       </div>
       <div class="comparison-card">
         <div class="comparison-heading"><strong>Not this</strong><strong>But this</strong></div>
-        <div class="comparison-row"><span>Job board</span><b>→</b><strong>Preparation system</strong></div>
-        <div class="comparison-row"><span>Therapy replacement</span><b>→</b><strong>Reflection &amp; next steps</strong></div>
-        <div class="comparison-row"><span>Subscription pressure</span><b>→</b><strong>One-time Own Plan</strong></div>
+        <div class="comparison-row"><span>Job board</span><b>&rarr;</b><strong>Preparation system</strong></div>
+        <div class="comparison-row"><span>Therapy replacement</span><b>&rarr;</b><strong>Reflection &amp; next steps</strong></div>
+        <div class="comparison-row"><span>Subscription pressure</span><b>&rarr;</b><strong>One-time Own Plan</strong></div>
       </div>
       <div class="value-strip"><span>One-time access</span><span>Own Plan</span><span>No subscription pressure</span></div>
     </section>

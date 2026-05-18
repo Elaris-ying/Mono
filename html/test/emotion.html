@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReBloom | Emotion Selection</title>
+  <link rel="stylesheet" href="../../css/pages/test-emotion.css">
+</head>
+<body data-page="reflection">
+  <header class="site-header">
+    <a class="brand" href="../index.html">ReBloom</a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html" data-page="home">Home</a>
+      <a href="barrier.html" data-page="reflection">Reflection</a>
+      <a href="../my_plan/plan_index.html" data-page="plan">My Plan</a>
+      <a href="../support.html" data-page="support">Support</a>
+    </nav>
+  </header>
+
+  <main class="app-screen emotion-screen" id="emotion-screen">
+    <div class="reflection-art" aria-hidden="true">
+      <img src="../../assets/images/barrier-selection-illustration.png?v=2" alt="">
+    </div>
+
+    <section class="screen-copy">
+      <h1>How do these barriers<br>make you feel?</h1>
+      <p>Select emotions for each barrier, one at a time.</p>
+      <p class="step-label">Step 2 of 4 · Emotion Reflection</p>
+      <div class="progress-track" aria-hidden="true"><span></span></div>
+      <p class="step-map">Barriers → Emotions → Impact → Support</p>
+    </section>
+
+    <section class="emotion-layout" aria-label="Emotion reflection">
+      <aside class="emotion-card selected-barriers-panel">
+        <h2>Selected barriers</h2>
+        <p>Choose one barrier to reflect on.</p>
+        <div class="selected-barrier-list" id="emotion-barrier-list"></div>
+      </aside>
+
+      <section class="emotion-card barrier-reflection-panel">
+        <h2>Barrier reflection</h2>
+        <p class="panel-kicker">Current barrier</p>
+        <div class="current-barrier">
+          <span id="current-barrier-number">1</span>
+          <strong id="current-barrier-title">Childcare responsibilities</strong>
+        </div>
+        <p id="current-barrier-copy">Managing childcare while preparing to return to work.</p>
+        <h3>How does this make you feel?</h3>
+        <p>Select one or more emotions.</p>
+        <div class="emotion-chip-grid" id="emotion-chip-grid"></div>
+        <div class="emotion-save-row">
+          <div>
+            <p id="selected-emotion-note">Selected: None yet</p>
+            <p>You can continue to the next barrier after saving this reflection.</p>
+          </div>
+          <button class="button button-primary" id="save-next-barrier" type="button">Save &amp; next barrier</button>
+        </div>
+      </section>
+
+      <aside class="emotion-card reflection-summary-panel">
+        <h2>Reflection summary</h2>
+        <div class="summary-list" id="emotion-summary-list"></div>
+        <p class="summary-note">Each barrier uses the same emotion options for consistent comparison.</p>
+      </aside>
+    </section>
+
+    <div class="emotion-bottom-actions">
+      <a class="button button-text" href="barrier.html">Back</a>
+      <a class="button button-primary" id="emotion-continue-step" href="impact.html">Continue</a>
+    </div>
+  </main>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

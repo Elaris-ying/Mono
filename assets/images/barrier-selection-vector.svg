@@ -1,0 +1,39 @@
+<svg width="420" height="320" viewBox="0 0 420 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Soft illustration of a mother reflecting with a heart and leaves">
+  <rect width="420" height="320" fill="#F7F5F2"/>
+  <path d="M92 263C157 271 244 271 327 260" stroke="#DDE2D8" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+
+  <path d="M82 124C62 93 17 101 18 139C19 174 71 199 82 207C93 199 145 174 146 139C147 101 102 93 82 124Z" fill="#EFA878" opacity="0.72"/>
+
+  <path d="M314 72C284 100 276 136 281 176" stroke="#A8B39E" stroke-width="9" stroke-linecap="round" opacity="0.62"/>
+  <path d="M298 104C323 100 339 84 349 59C323 63 305 78 298 104Z" fill="#A8B39E" opacity="0.48"/>
+  <path d="M281 150C312 150 334 132 346 103C314 105 290 122 281 150Z" fill="#A8B39E" opacity="0.42"/>
+  <path d="M288 189C314 196 340 185 358 160C328 153 303 163 288 189Z" fill="#A8B39E" opacity="0.34"/>
+
+  <path d="M92 211C68 198 52 181 43 158" stroke="#A8B39E" stroke-width="7" stroke-linecap="round" opacity="0.56"/>
+  <path d="M47 167C25 160 12 145 6 123C29 127 44 141 47 167Z" fill="#A8B39E" opacity="0.46"/>
+  <path d="M68 191C43 193 24 182 10 161C35 159 55 169 68 191Z" fill="#A8B39E" opacity="0.35"/>
+
+  <path d="M164 197C175 143 218 111 264 119C309 127 337 169 336 226C300 253 212 256 164 197Z" fill="#A3B18A"/>
+  <path d="M164 197C175 143 218 111 264 119C309 127 337 169 336 226C300 253 212 256 164 197Z" fill="url(#softBody)" opacity="0.35"/>
+
+  <path d="M196 127C184 102 196 76 224 66C244 59 268 64 281 82C292 96 292 116 284 130C276 144 262 151 247 151H220C209 151 200 141 196 127Z" fill="#F3D8C9"/>
+  <path d="M226 66C205 78 195 96 197 119C200 143 216 158 241 162C223 174 203 169 187 154C170 138 164 111 174 90C184 69 204 58 226 66Z" fill="#4F6D7A"/>
+  <path d="M224 64C243 45 281 52 295 79C310 108 293 141 266 150C276 130 277 105 263 88C253 76 238 69 224 64Z" fill="#4F6D7A"/>
+  <path d="M249 103C257 109 263 117 268 127" stroke="#4F6D7A" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M233 120C240 123 247 122 253 118" stroke="#D59B84" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M289 139C302 153 309 171 310 192" stroke="#4F6D7A" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+
+  <path d="M147 217C169 229 191 232 216 228" stroke="#F0BE98" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M220 230C254 237 291 235 325 223" stroke="#F0BE98" stroke-width="8" stroke-linecap="round" opacity="0.4"/>
+
+  <circle cx="139" cy="112" r="6" fill="#F0BE98" opacity="0.34"/>
+  <circle cx="343" cy="220" r="7" fill="#F0BE98" opacity="0.28"/>
+  <circle cx="126" cy="232" r="5" fill="#A8B39E" opacity="0.32"/>
+
+  <defs>
+    <linearGradient id="softBody" x1="178" y1="132" x2="324" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEF2E9"/>
+      <stop offset="1" stop-color="#A3B18A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

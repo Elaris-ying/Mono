@@ -410,6 +410,8 @@ blockquote {
 
 .resource-item.tinted {
   background: var(--color-peach-soft);
+}
+
 .featured-guide {
   background: #f3f1ee;
   border-radius: 22px;
