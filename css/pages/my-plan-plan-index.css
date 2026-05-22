@@ -234,6 +234,7 @@ body {
   margin: 14px auto 0;
   min-height: 58px;
   padding: 13px 20px;
+  transform: translateX(-37px);
   width: min(100%, 540px);
 }
 
@@ -452,6 +453,10 @@ blockquote {
 
   .focus-card {
     min-height: auto;
+  }
+
+  .mini-info-card {
+    transform: none;
   }
 }
 
