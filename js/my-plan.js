@@ -1,0 +1,18 @@
+const planCards = document.querySelectorAll(".next-card");
+
+planCards.forEach(card => {
+  card.addEventListener("click", () => {
+    planCards.forEach(item => item.classList.toggle("is-selected", item === card));
+  });
+});
+
+const planButtons = document.querySelectorAll(".small-pill-button");
+
+planButtons.forEach(button => {
+  button.addEventListener("click", event => {
+    event.stopPropagation();
+    const card = button.closest(".next-card");
+    if (!card) return;
+    planCards.forEach(item => item.classList.toggle("is-selected", item === card));
+  });
+});
