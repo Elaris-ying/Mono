@@ -1,13 +1,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReBloom | My Plan</title>
-  <link rel="stylesheet" href="../../css/pages/my-plan-plan-index.css">
+  <link rel="stylesheet" href="../../css/pages/my-plan-plan-index.css" />
 </head>
-<body data-page="my-plan-plan-index">
-  <main></main>
+
+<body data-page="plan">
+  <header class="site-header">
+    <a class="brand" href="../index.html">ReBloom</a>
+
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html" data-page="home">Home</a>
+      <a href="../test/barrier.html" data-page="reflection">Reflection</a>
+      <a href="plan_index.html" data-page="plan">My Plan</a>
+      <a href="../support.html" data-page="support">Support</a>
+    </nav>
+  </header>
+
+  <main class="my-plan-page">
+    <section class="plan-hero section">
+      <h1>My Support Plan</h1>
+      <p class="page-intro">
+        A personalised plan based on your current barriers, emotions, and impact level.
+      </p>
+
+      <article class="suggestion-banner">
+        <div class="suggestion-icon" aria-hidden="true">!</div>
+
+        <div class="suggestion-copy">
+          <strong>Current suggestion</strong>
+          <p>
+            You may benefit from emotional support first, with gentle work preparation when you feel ready.
+          </p>
+        </div>
+
+        <span class="suggestion-tag">High impact · gentle pace</span>
+      </article>
+    </section>
+
+    <section class="section plan-focus-section">
+      <div class="section-heading-row">
+        <h2>Your current focus</h2>
+        <p>These two areas are generated from your reflection results.</p>
+      </div>
+
+      <div class="focus-card-grid">
+        <article class="focus-card">
+          <div class="focus-icon focus-icon-peach" aria-hidden="true">⌁</div>
+
+          <div class="focus-content">
+            <h3>Support for Me</h3>
+            <p>For emotional recovery, confidence, and daily pressure.</p>
+
+            <div class="mini-info-card mini-info-soft">
+              <strong>Main need</strong>
+              <span id="plan-focus-copy">
+                Reduce pressure before making bigger career decisions.
+              </span>
+            </div>
+
+            <div class="mini-info-card">
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Suggested first action</strong>
+                <span>Take one 10-minute quiet break this week.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="focus-card">
+          <div class="focus-icon focus-icon-blue" aria-hidden="true">⌃</div>
+
+          <div class="focus-content">
+            <h3>Work Readiness</h3>
+            <p>Gentle career preparation for when you feel ready.</p>
+
+            <div class="mini-info-card mini-info-green">
+              <strong>Optional path</strong>
+              <span id="plan-focus">
+                Prepare slowly without rushing into applications.
+              </span>
+            </div>
+
+            <div class="mini-info-card">
+              <span class="check-icon" aria-hidden="true">✓</span>
+              <div>
+                <strong>Suggested first action</strong>
+                <span>List two flexible work needs.</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section plan-next-section">
+      <div class="section-heading-row">
+        <h2>Choose where to go next</h2>
+        <p>Each entry opens a different support area.</p>
+      </div>
+
+      <div class="next-card-grid">
+        <article class="next-card">
+          <div class="next-icon next-icon-blue" aria-hidden="true">＋</div>
+
+          <div class="next-card-copy">
+            <h3>Today’s Micro Steps</h3>
+            <p>Start three gentle 5-minute actions.</p>
+          </div>
+
+          <div class="next-card-action">
+            <button class="small-pill-button small-pill-blue" type="button">
+              Start steps
+            </button>
+            <span class="arrow-icon" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <article class="next-card">
+          <div class="next-icon next-icon-green" aria-hidden="true">▣</div>
+
+          <div class="next-card-copy">
+            <h3>Identity &amp; Skills Hub</h3>
+            <p>Reframe your skills and career gap.</p>
+          </div>
+
+          <div class="next-card-action">
+            <button class="small-pill-button small-pill-green" type="button">
+              Open hub
+            </button>
+            <span class="arrow-icon" aria-hidden="true">→</span>
+          </div>
+        </article>
+
+        <article class="next-card">
+          <div class="next-icon next-icon-peach" aria-hidden="true">●●</div>
+
+          <div class="next-card-copy">
+            <h3>Support Network</h3>
+            <p>Find peer stories and family tools.</p>
+          </div>
+
+          <div class="next-card-action">
+            <button class="small-pill-button small-pill-peach" type="button">
+              Explore support
+            </button>
+            <span class="arrow-icon" aria-hidden="true">→</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="prototype-note">
+        Prototype note: the three bottom cards are clickable entry points for the next support modules.
+      </p>
+    </section>
+
+    <section class="visually-hidden" aria-hidden="true">
+      <blockquote id="script-output">
+        When I notice emotional pressure, I can choose a small support action before deciding what to do next.
+      </blockquote>
+
+      <ul id="plan-barriers">
+        <li>Confidence loss</li>
+        <li>Limited energy</li>
+        <li>Childcare responsibilities</li>
+      </ul>
+
+      <div id="task-list">
+        <label>
+          <input type="checkbox" />
+          <span>Use one support action.</span>
+        </label>
+      </div>
+    </section>
+  </main>
+
   <script src="../../js/app.js"></script>
 </body>
 </html>
