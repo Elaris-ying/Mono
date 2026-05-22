@@ -168,8 +168,8 @@ body {
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-soft);
   display: grid;
-  gap: 20px;
-  grid-template-columns: auto 1fr;
+  gap: 18px;
+  grid-template-columns: 56px minmax(0, 1fr);
   min-height: 270px;
   padding: 34px 30px;
 }
@@ -207,6 +207,11 @@ body {
   color: #7e9463;
 }
 
+.focus-content {
+  display: flex;
+  flex-direction: column;
+}
+
 .focus-content h3 {
   color: var(--color-ink);
   font-size: clamp(28px, 3vw, 36px);
@@ -226,9 +231,10 @@ body {
   border-radius: 18px;
   display: flex;
   gap: 14px;
-  margin-top: 14px;
+  margin: 14px auto 0;
   min-height: 58px;
   padding: 13px 20px;
+  width: min(100%, 540px);
 }
 
 .mini-info-soft {
@@ -253,17 +259,33 @@ body {
   line-height: 1.35;
 }
 
+.task-card {
+  cursor: pointer;
+}
+
 .check-icon {
   align-items: center;
-  background: var(--color-green);
+  background: transparent;
+  border: 2px solid var(--color-green);
   border-radius: 50%;
   color: #fff !important;
+  cursor: pointer;
   display: flex !important;
+  flex: 0 0 auto;
   font-size: 18px !important;
   font-weight: 900;
   height: 28px;
   justify-content: center;
+  padding: 0;
   width: 28px;
+}
+
+.check-icon.is-checked {
+  background: var(--color-green);
+}
+
+.check-icon.is-checked::before {
+  content: "✓";
 }
 
 .next-card-grid {
@@ -346,9 +368,16 @@ body {
 }
 
 .arrow-icon {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
   color: var(--color-blue);
+  display: inline-flex;
   font-size: 26px;
   font-weight: 900;
+  line-height: 1;
+  padding: 0 !important;
 }
 
 .next-card:nth-child(2) .arrow-icon {
