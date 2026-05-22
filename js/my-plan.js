@@ -16,3 +16,12 @@ planButtons.forEach(button => {
     planCards.forEach(item => item.classList.toggle("is-selected", item === card));
   });
 });
+
+const taskChecks = document.querySelectorAll(".task-check");
+
+taskChecks.forEach(check => {
+  check.addEventListener("click", () => {
+    const isChecked = check.classList.toggle("is-checked");
+    check.setAttribute("aria-pressed", String(isChecked));
+  });
+});
