@@ -1,13 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReBloom | Micro-step Action Centre</title>
-  <link rel="stylesheet" href="../../css/pages/my-plan-micro-step-action-centre.css">
+  <link rel="stylesheet" href="../../css/pages/my-plan-micro-step-action-centre.css" />
 </head>
-<body data-page="my-plan-micro-step-action-centre">
-  <main></main>
+
+<body data-page="plan">
+  <header class="site-header">
+    <a class="brand" href="../index.html">ReBloom</a>
+
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html" data-page="home">Home</a>
+      <a href="../test/barrier.html" data-page="reflection">Reflection</a>
+      <a href="plan_index.html" data-page="plan">My Plan</a>
+      <a href="../support.html" data-page="support">Support</a>
+    </nav>
+  </header>
+
+  <main class="micro-page">
+    <section class="micro-hero section">
+      <div class="hero-copy">
+        <a class="back-link" href="plan_index.html">← Back to My Support Plan</a>
+        <h1>Today’s Micro Steps</h1>
+        <p>Three gentle 5-minute actions to rebuild momentum without rushing into job applications.</p>
+      </div>
+
+      <article class="pace-card">
+        <strong>Today’s pace</strong>
+        <div><span>5 min</span> low-pressure start</div>
+        <div class="pace-track"><span></span></div>
+      </article>
+    </section>
+
+    <section class="section micro-layout">
+      <article class="tracker-card">
+        <div class="card-heading">
+          <span class="circle-icon circle-blue">＋</span>
+          <div>
+            <h2>Micro-step Tracker</h2>
+            <p>Complete one, two, or all three. Skipping today does not reset your progress.</p>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <article class="micro-step is-complete">
+            <button class="step-check" type="button" aria-label="Toggle CV step" aria-pressed="true"></button>
+            <div>
+              <h3>Update one line of your CV</h3>
+              <p>Small edit only. No need to finish the whole document.</p>
+            </div>
+            <button class="step-status step-status-done" type="button">Done</button>
+          </article>
+
+          <article class="micro-step is-current">
+            <button class="step-check" type="button" aria-label="Toggle industry update step" aria-pressed="false"></button>
+            <div>
+              <h3>Read one short industry update</h3>
+              <p>A 2-minute knowledge patch to reduce skill anxiety.</p>
+            </div>
+            <button class="step-status step-status-start" type="button">Start</button>
+          </article>
+
+          <article class="micro-step">
+            <button class="step-check" type="button" aria-label="Toggle strength step" aria-pressed="false"></button>
+            <div>
+              <h3>Write one strength from today</h3>
+              <p>Rebuild professional identity from daily evidence.</p>
+            </div>
+            <button class="step-status step-status-later" type="button">Later</button>
+          </article>
+        </div>
+      </article>
+
+      <aside class="side-column">
+        <article class="identity-card">
+          <h2>Career Identity Recovery</h2>
+          <p>Progress is based on gentle actions, not job success rate.</p>
+
+          <div class="progress-ring" aria-label="42 percent rebuilding">
+            <div class="progress-ring-inner">
+              <strong>42%</strong>
+              <span>rebuilding</span>
+            </div>
+          </div>
+
+          <div class="identity-tags">
+            <span>No pressure</span>
+            <span>Small wins</span>
+          </div>
+        </article>
+
+        <article class="mood-card">
+          <h2>Mood Reset</h2>
+          <p>Feeling anxious? Pause the plan and take a short reset.</p>
+          <div class="mood-actions">
+            <button type="button">2-min reset</button>
+            <button type="button">Pause today</button>
+          </div>
+        </article>
+      </aside>
+    </section>
+
+    <section class="section suggested-next">
+      <div class="circle-icon circle-peach">＋</div>
+      <div>
+        <h2>Suggested next after today’s steps</h2>
+        <p>Open Identity &amp; Skills Hub to reframe today’s experience into a professional skill.</p>
+      </div>
+      <a class="skills-button" href="Identity &amp; Skills Hub.html">Go to skills hub</a>
+    </section>
+
+    <p class="section prototype-note">
+      Prototype note: this page focuses on decision paralysis by showing only three low-pressure daily actions.
+    </p>
+  </main>
+
   <script src="../../js/app.js"></script>
+  <script src="../../js/micro-steps.js"></script>
 </body>
 </html>
