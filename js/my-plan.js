@@ -3,6 +3,11 @@ const planCards = document.querySelectorAll(".next-card");
 planCards.forEach(card => {
   card.addEventListener("click", () => {
     planCards.forEach(item => item.classList.toggle("is-selected", item === card));
+
+    const title = card.querySelector("h3")?.textContent?.trim();
+    if (title === "Support Network") {
+      window.location.href = "Support & Relational Network.html";
+    }
   });
 });
 
@@ -14,6 +19,11 @@ planButtons.forEach(button => {
     const card = button.closest(".next-card");
     if (!card) return;
     planCards.forEach(item => item.classList.toggle("is-selected", item === card));
+
+    const title = card.querySelector("h3")?.textContent?.trim();
+    if (title === "Support Network") {
+      window.location.href = "Support & Relational Network.html";
+    }
   });
 });
 
