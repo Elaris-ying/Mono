@@ -1,13 +1,21 @@
 const planCards = document.querySelectorAll(".next-card");
 
+function openLinkedPlanCard(card) {
+  const title = card.querySelector("h3")?.textContent?.trim();
+
+  if (title === "Identity & Skills Hub") {
+    window.location.href = "Identity & Skills Hub.html";
+  }
+
+  if (title === "Support Network") {
+    window.location.href = "Support & Relational Network.html";
+  }
+}
+
 planCards.forEach(card => {
   card.addEventListener("click", () => {
     planCards.forEach(item => item.classList.toggle("is-selected", item === card));
-
-    const title = card.querySelector("h3")?.textContent?.trim();
-    if (title === "Support Network") {
-      window.location.href = "Support & Relational Network.html";
-    }
+    openLinkedPlanCard(card);
   });
 });
 
@@ -19,11 +27,7 @@ planButtons.forEach(button => {
     const card = button.closest(".next-card");
     if (!card) return;
     planCards.forEach(item => item.classList.toggle("is-selected", item === card));
-
-    const title = card.querySelector("h3")?.textContent?.trim();
-    if (title === "Support Network") {
-      window.location.href = "Support & Relational Network.html";
-    }
+    openLinkedPlanCard(card);
   });
 });
 
