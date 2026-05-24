@@ -1,13 +1,126 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReBloom | Support</title>
-  <link rel="stylesheet" href="../css/pages/support.css">
+  <link rel="stylesheet" href="../css/pages/support.css" />
 </head>
+
 <body data-page="support">
-  <main></main>
+  <header class="site-header">
+    <a class="brand" href="index.html">ReBloom</a>
+
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="test/barrier.html" data-page="reflection">Reflection</a>
+      <a href="my_plan/plan_index.html" data-page="plan">My Plan</a>
+      <a href="support.html" data-page="support">Support</a>
+    </nav>
+  </header>
+
+  <main class="support-page">
+    <section class="support-hero section">
+      <h1>Support Resources</h1>
+      <p>Practical guides for parenting, job search, and emotional wellbeing.</p>
+
+      <label class="resource-search-wrap" for="resource-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="resource-search" type="search" placeholder="Search childcare, CV, interview, confidence..." />
+      </label>
+    </section>
+
+    <section class="section resource-panel">
+      <aside class="topic-browser">
+        <h2>Browse by topic</h2>
+
+        <button class="topic-button topic-blue is-active" type="button" data-topic="parenting">
+          <span></span>Parenting Support
+        </button>
+        <button class="topic-button topic-green" type="button" data-topic="job">
+          <span></span>Job Search Guidance
+        </button>
+        <button class="topic-button topic-peach" type="button" data-topic="wellbeing">
+          <span></span>Emotional Wellbeing
+        </button>
+        <button class="topic-button topic-grey" type="button" data-topic="family">
+          <span></span>Family Communication
+        </button>
+
+        <p>Resources are organised by common return-to-work needs.</p>
+      </aside>
+
+      <article class="featured-guide" id="featured-guide">
+        <h2>Featured guide</h2>
+        <div class="featured-card">
+          <span class="feature-icon" aria-hidden="true">＋</span>
+          <h3>Build a Childcare Routine That Works</h3>
+          <p>Create a simple daily structure around childcare, personal time, and gentle work preparation.</p>
+          <button type="button">Open guide</button>
+        </div>
+      </article>
+
+      <aside class="recommended-guides" id="recommended-guides">
+        <h2>Recommended</h2>
+        <article class="recommend-card recommend-green">
+          <h3>Flexible Work Checklist</h3>
+          <p>Prepare before job searching.</p>
+        </article>
+        <article class="recommend-card recommend-peach">
+          <h3>Confidence Reset Guide</h3>
+          <p>Short prompts for hard days.</p>
+        </article>
+        <article class="recommend-card recommend-blue">
+          <h3>Family Support Script</h3>
+          <p>Ask for practical help clearly.</p>
+        </article>
+      </aside>
+    </section>
+
+    <section class="section learning-section">
+      <h2>Quick learning modules</h2>
+      <p>Short guidance blocks users can read without feeling overloaded.</p>
+
+      <div class="module-results" id="module-results">
+        <article class="learning-module">
+          <span class="module-tag tag-blue">Parenting Support</span>
+          <div>
+            <h3>Morning routine tips</h3>
+            <p>Plan childcare, meals, and personal preparation in smaller steps.</p>
+          </div>
+          <a href="#">Read →</a>
+        </article>
+
+        <article class="learning-module">
+          <span class="module-tag tag-green">Job Guidance</span>
+          <div>
+            <h3>Update one section of your CV</h3>
+            <p>Start with one role, one skill, or one sentence. No full rewrite needed.</p>
+          </div>
+          <a href="#">Read →</a>
+        </article>
+
+        <article class="learning-module">
+          <span class="module-tag tag-peach">Wellbeing</span>
+          <div>
+            <h3>A 2-minute anxiety reset</h3>
+            <p>A short grounding exercise before making decisions or applying for work.</p>
+          </div>
+          <a href="#">Start →</a>
+        </article>
+      </div>
+    </section>
+
+    <p class="section prototype-note">
+      Prototype note: this layout reduces visual clutter by using topic navigation, one featured guide, and horizontal learning modules.
+    </p>
+  </main>
+
   <script src="../js/app.js"></script>
 </body>
 </html>
